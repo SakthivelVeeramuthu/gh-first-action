@@ -1,0 +1,12 @@
+name: my-first-gh-workflow
+on: workflow_dispatch
+jobs:
+   first_workflow:
+     runs-on: ubuntu-latest
+     steps:
+       - name: say hello to first github-action
+         run: echo "Hello, This is my first github-action"
+       - name: say goodbye to github-action
+         run: echo "Hi, Time to say bye"
+         
+  
